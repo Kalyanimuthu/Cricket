@@ -1,0 +1,1 @@
+web: gunicorn player_history_project.wsgi:application

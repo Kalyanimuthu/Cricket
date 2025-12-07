@@ -1,0 +1,13 @@
+{% extends "players/base.html" %}
+
+{% block content %}
+<h3 class="mb-3">Delete Player</h3>
+
+<p>Are you sure you want to delete <strong>{{ player.name }}</strong>?</p>
+
+<form method="post" class="mt-3">
+    {% csrf_token %}
+    <button class="btn btn-danger">Yes, Delete</button>
+    <a href="{% url 'player_detail' player.pk %}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}
